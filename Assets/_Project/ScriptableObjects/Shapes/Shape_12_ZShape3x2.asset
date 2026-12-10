@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f8a2c91d3e74b52a6091e83c7b4d501, type: 3}
+  m_Name: Shape_12_ZShape3x2
+  m_EditorClassIdentifier: 
+  shapeName: Z-Shape 3x2
+  cells:
+  - {x: 0, y: 1}
+  - {x: 1, y: 1}
+  - {x: 1, y: 0}
+  - {x: 2, y: 0}
+  blockColor: {r: 1, g: 0.2784314, b: 0.49411765, a: 1}
+  spawnWeight: 9
+  canRotate: 1

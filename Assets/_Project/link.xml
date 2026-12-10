@@ -1,0 +1,8 @@
+<linker>
+  <!-- Preserve JsonUtility serialized DTOs when Managed Stripping Level is set to High for WebGL builds -->
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="CyberBlockBlast.Core.SavedRunSnapshot" preserve="all" />
+    <type fullname="CyberBlockBlast.Services.OnlineLeaderboardManager" preserve="all" />
+    <type fullname="CyberBlockBlast.Services.LeaderboardEntryData" preserve="all" />
+  </assembly>
+</linker>
